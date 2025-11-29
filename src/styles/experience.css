@@ -1,0 +1,102 @@
+
+.experience-section {
+    padding: 5rem 0;
+    background-color: hsl(220 20% 25% / 0.2);
+  }
+  
+  .experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .experience-card {
+    display: flex;
+    gap: var(--spacing-lg);
+  }
+  
+  .experience-icon-wrapper {
+    flex-shrink: 0;
+  }
+  
+  .experience-icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    background-color: hsl(180 100% 50% / 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .experience-icon svg {
+    width: 2rem;
+    height: 2rem;
+    color: var(--color-primary);
+  }
+  
+  .experience-content {
+    flex: 1;
+  }
+  
+  .experience-header {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .experience-role {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+  
+  .experience-company {
+    color: var(--color-primary);
+    font-weight: 500;
+  }
+  
+  .experience-period {
+    color: var(--color-muted-foreground);
+    font-size: 0.875rem;
+    margin-top: var(--spacing-sm);
+  }
+  
+  .experience-achievements {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .experience-achievements li {
+    display: flex;
+    gap: 0.75rem;
+    color: var(--color-muted-foreground);
+  }
+  
+  .experience-achievements li::before {
+    content: '▹';
+    color: var(--color-primary);
+    margin-top: 0.375rem;
+    flex-shrink: 0;
+  }
+  
+  @media (min-width: 768px) {
+    .experience-header {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+    
+    .experience-period {
+      margin-top: 0;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .experience-card {
+      flex-direction: column;
+    }
+  }
+  
